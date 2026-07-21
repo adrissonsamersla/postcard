@@ -1,0 +1,8 @@
+# Common stuff
+.env
+
+# Gleam stuff
+*.beam
+*.ez
+/build
+erl_crash.dump
